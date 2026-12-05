@@ -1,0 +1,213 @@
+#: locale=es
+
+## Acción
+
+### URL
+PopupWebFrameBehaviour_5A4BF64C_429B_5A01_41CB_4266933768E3.url = https://lydierna.com/
+LinkBehaviour_55710B21_4297_4A12_41B1_3D38D0F2358B.source = https://lydierna.com/
+WebFrame_5EF9CF74_469F_FE4D_41B1_B724EA6CC38D.url = https://maps.app.goo.gl/q2S9trsevYUwDEwP9
+LinkBehaviour_5FFF65EE_42BB_38DD_41B7_4FE844070C06.source = https://wa.me/c/56986153510
+WebFrame_22F9EEFF_0C1A_2293_4165_411D4444EFEA_mobile.url = https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14377.55330038866!2d-73.99492968084243!3d40.75084469078082!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9f775f259%3A0x999668d0d7c3fd7d!2s400+5th+Ave%2C+New+York%2C+NY+10018!5e0!3m2!1ses!2sus!4v1467271743182
+
+## E-Learning
+
+### Nombre Puntuación
+score1.label = Puntuación 1
+
+### Pantalla Fin de Tiempo
+quizTimeout_1B8D7232_08D4_1A71_419B_99BE93E38998.title = - TIMEOUT -
+quizTimeout_1B8D7232_08D4_1A71_419B_99BE93E38998.repeat = Repeat
+quizTimeout_1B8D7232_08D4_1A71_419B_99BE93E38998.score = View Score
+
+### Pantalla Pregunta
+quizQuestion_1B8C9232_08D4_1A71_419F_6C1FF91BC853.ok = OK
+
+### Pantalla Reporte
+quizScore_1B8E8233_08D4_1A77_419C_F8114E3CEB1A.title = - SCORE -
+quizScore_1B8E8233_08D4_1A77_419C_F8114E3CEB1A.completion = Completed
+quizScore_1B8E8233_08D4_1A77_419C_F8114E3CEB1A.questionsCorrect = Correct
+quizScore_1B8E8233_08D4_1A77_419C_F8114E3CEB1A.downloadCSV = Download .csv
+quizScore_1B8E8233_08D4_1A77_419C_F8114E3CEB1A.questionsIncorrect = Incorrect
+quizScore_1B8E8233_08D4_1A77_419C_F8114E3CEB1A.items = Items Found
+quizScore_1B8E8233_08D4_1A77_419C_F8114E3CEB1A.questions = Questions
+quizScore_1B8E8233_08D4_1A77_419C_F8114E3CEB1A.repeat = Repeat
+quizScore_1B8E8233_08D4_1A77_419C_F8114E3CEB1A.submitToLMS = Submit
+quizScore_1B8E8233_08D4_1A77_419C_F8114E3CEB1A.elapsedTime = Time
+
+## Media
+
+### Subtítulos de Video
+
+### Título
+panorama_531EF53E_58D8_ADC9_41BF_412419584DFB.label = 3
+video_13D3B330_093C_7D98_4103_33378A71CC00.label = Entre el mar, las embarcaciones y los paisajes del sur, nuestra ciudad nos regala postales única
+panorama_69770BCB_657A_218E_41D2_6D036ECF5B22.label = Hab. Estandar 2 Camas Individuales
+panorama_6977F829_657A_6E8A_41CE_1A53B39863B4.label = Hab. Estandar Matrimonial + Individual
+panorama_6976635F_657A_2286_41C3_AD9C27058558.label = Hab. Matrimonal Vista al Mar
+panorama_7498FC2E_659A_2689_41B8_46AD4FA8C853.label = Hab. Matrimonial Estandar
+video_2D417C53_3E36_A537_41C8_8D8164C7A136.label = Hero_ibishotel
+video_13E9C964_093C_0DBA_41A1_9EDF89422273.label = Hoy recorrimos Angelmó en un día domingo frío de Octubre.#angelmó #regiondeloslagos #surdechile 
+photo_06D8F4D6_10C8_DAC1_41AA_AF6EA92DBA68.label = Logo_ibis_RGB
+panorama_9F144EB8_8C96_A588_41DE_D5F8BC17EE5C.label = Panorama trasero - hotel
+panorama_53A623BD_42FA_FA03_41C6_E921505645DA.label = Panorama_principal
+video_12961749_08D4_05D6_4188_054B7E2682DC.label = SAs.mp4
+video_1119763F_093C_045C_419E_79A02451A678.label = TVtrip-web-480p-V2
+video_1275F083_08D4_1B55_41A3_C99952B69EB6.label = UD_patagoniacosta_4033810148374086782_56487404859_23_11_2026
+video_1F4064F9_094C_1839_4199_AA5388CD7A18.label = UD_terminaldebusespm_3597813474752509402_65228287528_23_11_2026
+video_1D5B9690_08DC_074F_4180_33DD273CE561.label = UD_turismo_puertomontt_3721875003743681339_6929409545_23_11_2026
+video_12AE017F_094C_1C5A_41A2_76DB20DC53FD.label = UD_vista360_cl_3853754842188007058_2997895133_23_11_2026
+video_1DEF1552_0B5C_1A24_419D_78E2CC72D61A.label = UD_volcanosornocentrodemontana_4033125845769245497_58861085436_23_11_2026
+video_1C1EFE67_08CC_07FC_41A3_5FF65BF70FCE.label = UD_volcanosornocentrodemontana_4033125845769245497_58861085436_23_11_2026
+video_11667793_0974_04D6_417C_46B47DDDEBC7.label = atarded ere
+panorama_6997169A_657B_E389_41CA_1CA3E7AC80CF.label = comedor
+panorama_69773AAC_657A_2389_41D5_DD19FAB7015B.label = comedor_bufet
+panorama_69777342_657A_22FE_41B4_465E91C58984.label = comedor_bufet2
+panorama_6976B959_657B_EE8A_41BC_A40A8D3DE0C0.label = comedor_ingreso
+panorama_69771237_657A_2286_41D4_ED11C53AEBF1.label = comedor_salon
+video_13E9341F_0934_1B84_4199_D851303C0E1C.label = costapaseo.mp4
+panorama_54B9AAAF_58D8_E4C7_41BE_E9609B3585F4.label = geolocalización - hotel
+panorama_69774E32_657A_229E_41D5_912B78006EB4.label = hab1a
+panorama_697730FE_657A_5F86_4139_B1042C4F3F44.label = hab1b
+panorama_6977336A_657A_628E_41D5_5D5A639E4328.label = hab1c
+panorama_697725C0_657A_61F9_41D7_F45C3F397AF1.label = hab1d
+panorama_6977DA90_657A_639A_41D0_32EFC8C7F4F2.label = hab2a
+panorama_69778CFA_657A_678E_41D6_41AD6B66EE3F.label = hab2b
+panorama_6977FF55_657A_629B_41D8_FA7485376BE5.label = hab2c
+panorama_6977B1AA_657A_6189_41CA_032B3AD64F83.label = hab2d
+panorama_69766C36_657A_6686_41C7_34E11AAC19FA.label = hab3a
+panorama_6977BE9F_657A_6386_41A9_16F55993A68B.label = hab3b
+panorama_697640F6_657A_5F86_41AF_2C787F34F2E0.label = hab3c
+panorama_35797DA0_140F_B787_418F_0D5397C39EAA.label = hab4 (2)
+panorama_69765534_657A_269A_41C7_53985EAB3D28.label = hab4a
+panorama_69764854_657A_2E99_41C4_0ECC32890239.label = hab4b
+video_13FCE1A4_0935_FC85_4180_C4BE159CAB5A.label = mall costanera.mp4
+video_004A7E55_1403_F7E5_41AC_989E93B76B02.label = vertical 9-16 (1080x1920)
+video_110772C0_0974_1CAE_4192_A4A8F46E1BC4.label = video puerto montt
+video_13773DE5_093C_04BE_419D_DF249EF9DB44.label = ✈️Airbus 320 NEO perteneciente a @skyairline  matr.CC-AZP aterrizando por pista 35R Proveniente 
+
+### Video
+videolevel_5E2887EF_4683_AE63_41CB_5D9159EA8EAD.url = media/video_004A7E55_1403_F7E5_41AC_989E93B76B02_es.m3u8
+videolevel_01A6B58C_140F_756B_41A0_A599B369900A.url = media/video_004A7E55_1403_F7E5_41AC_989E93B76B02_es.mp4
+videolevel_5E2887EF_4683_AE63_41CB_5D9159EA8EAD.posterURL = media/video_004A7E55_1403_F7E5_41AC_989E93B76B02_poster_es.jpg
+videolevel_01A6B58C_140F_756B_41A0_A599B369900A.posterURL = media/video_004A7E55_1403_F7E5_41AC_989E93B76B02_poster_es.jpg
+videolevel_51D0B9E0_4680_A262_4197_73988C612A1E.url = media/video_110772C0_0974_1CAE_4192_A4A8F46E1BC4_es.m3u8
+videolevel_12C1B004_0974_3BB6_4181_F116E51C3E80.url = media/video_110772C0_0974_1CAE_4192_A4A8F46E1BC4_es.mp4
+videolevel_12C1B004_0974_3BB6_4181_F116E51C3E80.posterURL = media/video_110772C0_0974_1CAE_4192_A4A8F46E1BC4_poster_es.jpg
+videolevel_51D0B9E0_4680_A262_4197_73988C612A1E.posterURL = media/video_110772C0_0974_1CAE_4192_A4A8F46E1BC4_poster_es.jpg
+videolevel_514825FC_4680_A260_41C4_1F18A35D1CD0.url = media/video_1119763F_093C_045C_419E_79A02451A678_es.m3u8
+videolevel_10A60D1B_094C_045F_4193_8D436EEBB880.url = media/video_1119763F_093C_045C_419E_79A02451A678_es.mp4
+videolevel_10A60D1B_094C_045F_4193_8D436EEBB880.posterURL = media/video_1119763F_093C_045C_419E_79A02451A678_poster_es.jpg
+videolevel_514825FC_4680_A260_41C4_1F18A35D1CD0.posterURL = media/video_1119763F_093C_045C_419E_79A02451A678_poster_es.jpg
+videolevel_51B34C8E_4687_A2A1_41AB_15442B7D11AC.url = media/video_11667793_0974_04D6_417C_46B47DDDEBC7_es.m3u8
+videolevel_118E05F4_09CC_07E4_41A0_7410D26973F0.url = media/video_11667793_0974_04D6_417C_46B47DDDEBC7_es.mp4
+videolevel_118E05F4_09CC_07E4_41A0_7410D26973F0.posterURL = media/video_11667793_0974_04D6_417C_46B47DDDEBC7_poster_es.jpg
+videolevel_51B34C8E_4687_A2A1_41AB_15442B7D11AC.posterURL = media/video_11667793_0974_04D6_417C_46B47DDDEBC7_poster_es.jpg
+videolevel_5EF5005E_4680_A25D_41AB_ED4C2609C0DF.url = media/video_1275F083_08D4_1B55_41A3_C99952B69EB6_es.m3u8
+videolevel_1CF6336A_0934_1D82_4189_40A14EE09B2F.url = media/video_1275F083_08D4_1B55_41A3_C99952B69EB6_es.mp4
+videolevel_5EF5005E_4680_A25D_41AB_ED4C2609C0DF.posterURL = media/video_1275F083_08D4_1B55_41A3_C99952B69EB6_poster_es.jpg
+videolevel_1CF6336A_0934_1D82_4189_40A14EE09B2F.posterURL = media/video_1275F083_08D4_1B55_41A3_C99952B69EB6_poster_es.jpg
+videolevel_5EE4A2C5_4681_66AC_41C7_F74EA58324C8.url = media/video_12961749_08D4_05D6_4188_054B7E2682DC_es.m3u8
+videolevel_1309144A_0934_1B82_4196_77D50CA10528.url = media/video_12961749_08D4_05D6_4188_054B7E2682DC_es.mp4
+videolevel_1309144A_0934_1B82_4196_77D50CA10528.posterURL = media/video_12961749_08D4_05D6_4188_054B7E2682DC_poster_es.jpg
+videolevel_5EE4A2C5_4681_66AC_41C7_F74EA58324C8.posterURL = media/video_12961749_08D4_05D6_4188_054B7E2682DC_poster_es.jpg
+videolevel_5030A5CD_4680_A2A2_41C2_9217D47EC087.url = media/video_12AE017F_094C_1C5A_41A2_76DB20DC53FD_es.m3u8
+videolevel_13BA9240_094C_3FA8_4175_CE7AA10D1CB8.url = media/video_12AE017F_094C_1C5A_41A2_76DB20DC53FD_es.mp4
+videolevel_13BA9240_094C_3FA8_4175_CE7AA10D1CB8.posterURL = media/video_12AE017F_094C_1C5A_41A2_76DB20DC53FD_poster_es.jpg
+videolevel_5030A5CD_4680_A2A2_41C2_9217D47EC087.posterURL = media/video_12AE017F_094C_1C5A_41A2_76DB20DC53FD_poster_es.jpg
+videolevel_5E8C302B_4681_A1FB_41D1_573E6BB5334A.url = media/video_13773DE5_093C_04BE_419D_DF249EF9DB44_es.m3u8
+videolevel_130B7529_0934_058E_41A3_25EF1946657B.url = media/video_13773DE5_093C_04BE_419D_DF249EF9DB44_es.mp4
+videolevel_5E8C302B_4681_A1FB_41D1_573E6BB5334A.posterURL = media/video_13773DE5_093C_04BE_419D_DF249EF9DB44_poster_es.jpg
+videolevel_130B7529_0934_058E_41A3_25EF1946657B.posterURL = media/video_13773DE5_093C_04BE_419D_DF249EF9DB44_poster_es.jpg
+videolevel_5EBCA0B6_4681_A2EC_4179_A737FE72E39B.url = media/video_13D3B330_093C_7D98_4103_33378A71CC00_es.m3u8
+videolevel_130AE61B_0934_0782_41A3_4942BC671143.url = media/video_13D3B330_093C_7D98_4103_33378A71CC00_es.mp4
+videolevel_130AE61B_0934_0782_41A3_4942BC671143.posterURL = media/video_13D3B330_093C_7D98_4103_33378A71CC00_poster_es.jpg
+videolevel_5EBCA0B6_4681_A2EC_4179_A737FE72E39B.posterURL = media/video_13D3B330_093C_7D98_4103_33378A71CC00_poster_es.jpg
+videolevel_5E413549_4681_A3A4_41A7_2B6B9509F383.url = media/video_13E9341F_0934_1B84_4199_D851303C0E1C_es.m3u8
+videolevel_130EE802_0934_0B82_41A5_9693045BECDA.url = media/video_13E9341F_0934_1B84_4199_D851303C0E1C_es.mp4
+videolevel_5E413549_4681_A3A4_41A7_2B6B9509F383.posterURL = media/video_13E9341F_0934_1B84_4199_D851303C0E1C_poster_es.jpg
+videolevel_130EE802_0934_0B82_41A5_9693045BECDA.posterURL = media/video_13E9341F_0934_1B84_4199_D851303C0E1C_poster_es.jpg
+videolevel_5EA176D0_4681_EEA4_41BB_C112223D24E0.url = media/video_13E9C964_093C_0DBA_41A1_9EDF89422273_es.m3u8
+videolevel_130CE70F_0934_0582_4164_920EA3AFA62E.url = media/video_13E9C964_093C_0DBA_41A1_9EDF89422273_es.mp4
+videolevel_5EA176D0_4681_EEA4_41BB_C112223D24E0.posterURL = media/video_13E9C964_093C_0DBA_41A1_9EDF89422273_poster_es.jpg
+videolevel_130CE70F_0934_0582_4164_920EA3AFA62E.posterURL = media/video_13E9C964_093C_0DBA_41A1_9EDF89422273_poster_es.jpg
+videolevel_5E19A937_4681_63ED_419A_7EF945726F82.url = media/video_13FCE1A4_0935_FC85_4180_C4BE159CAB5A_es.m3u8
+videolevel_1300E8FA_0934_0C82_4183_F3C9BE7640A4.url = media/video_13FCE1A4_0935_FC85_4180_C4BE159CAB5A_es.mp4
+videolevel_5E19A937_4681_63ED_419A_7EF945726F82.posterURL = media/video_13FCE1A4_0935_FC85_4180_C4BE159CAB5A_poster_es.jpg
+videolevel_1300E8FA_0934_0C82_4183_F3C9BE7640A4.posterURL = media/video_13FCE1A4_0935_FC85_4180_C4BE159CAB5A_poster_es.jpg
+videolevel_5E698C2B_4680_A1E2_41B0_0E885B86215E.url = media/video_1C1EFE67_08CC_07FC_41A3_5FF65BF70FCE_es.m3u8
+videolevel_12ADF9E1_08CC_0CF6_4195_0F8830363F65.url = media/video_1C1EFE67_08CC_07FC_41A3_5FF65BF70FCE_es.mp4
+videolevel_5E698C2B_4680_A1E2_41B0_0E885B86215E.posterURL = media/video_1C1EFE67_08CC_07FC_41A3_5FF65BF70FCE_poster_es.jpg
+videolevel_12ADF9E1_08CC_0CF6_4195_0F8830363F65.posterURL = media/video_1C1EFE67_08CC_07FC_41A3_5FF65BF70FCE_poster_es.jpg
+videolevel_5ECEB747_4680_EFAC_41B9_1CF112F509BD.url = media/video_1D5B9690_08DC_074F_4180_33DD273CE561_es.m3u8
+videolevel_1CE9D277_0934_1F82_419E_2713B81D06ED.url = media/video_1D5B9690_08DC_074F_4180_33DD273CE561_es.mp4
+videolevel_5ECEB747_4680_EFAC_41B9_1CF112F509BD.posterURL = media/video_1D5B9690_08DC_074F_4180_33DD273CE561_poster_es.jpg
+videolevel_1CE9D277_0934_1F82_419E_2713B81D06ED.posterURL = media/video_1D5B9690_08DC_074F_4180_33DD273CE561_poster_es.jpg
+videolevel_513B33BE_4683_66DD_41D0_0A49018ABA55.url = media/video_1DEF1552_0B5C_1A24_419D_78E2CC72D61A_es.m3u8
+videolevel_1DF088C6_0B5C_0A2C_417E_93D42444E594.url = media/video_1DEF1552_0B5C_1A24_419D_78E2CC72D61A_es.mp4
+videolevel_513B33BE_4683_66DD_41D0_0A49018ABA55.posterURL = media/video_1DEF1552_0B5C_1A24_419D_78E2CC72D61A_poster_es.jpg
+videolevel_1DF088C6_0B5C_0A2C_417E_93D42444E594.posterURL = media/video_1DEF1552_0B5C_1A24_419D_78E2CC72D61A_poster_es.jpg
+videolevel_5110A1D5_4683_A2AE_419C_011A13BC61A4.url = media/video_1F4064F9_094C_1839_4199_AA5388CD7A18_es.m3u8
+videolevel_1C4BE532_0934_19C9_4180_97FC2EB488BF.url = media/video_1F4064F9_094C_1839_4199_AA5388CD7A18_es.mp4
+videolevel_1C4BE532_0934_19C9_4180_97FC2EB488BF.posterURL = media/video_1F4064F9_094C_1839_4199_AA5388CD7A18_poster_es.jpg
+videolevel_5110A1D5_4683_A2AE_419C_011A13BC61A4.posterURL = media/video_1F4064F9_094C_1839_4199_AA5388CD7A18_poster_es.jpg
+videolevel_511AA788_4680_AEA0_41C3_1943E411860A.url = media/video_2D417C53_3E36_A537_41C8_8D8164C7A136_es.m3u8
+videolevel_29972CE0_3E0A_A511_41C6_B787E424FA52.url = media/video_2D417C53_3E36_A537_41C8_8D8164C7A136_es.mp4
+videolevel_29972CE0_3E0A_A511_41C6_B787E424FA52.posterURL = media/video_2D417C53_3E36_A537_41C8_8D8164C7A136_poster_es.jpg
+videolevel_511AA788_4680_AEA0_41C3_1943E411860A.posterURL = media/video_2D417C53_3E36_A537_41C8_8D8164C7A136_poster_es.jpg
+
+## Skin
+
+### Botón
+Button_7DBCA382_7065_343F_41DB_48D975E3D9EC_mobile.label = Contact Information
+Button_7DBCA382_7065_343F_41DB_48D975E3D9EC.label = Contacto
+Button_7DB37382_7065_343F_41CC_EC41ABCCDE1B_mobile.label = Floorplan
+Button_7DB37382_7065_343F_41CC_EC41ABCCDE1B.label = Información Turismo
+Button_7DB35382_7065_343F_41C5_CF0EAF3E4CFF.label = Instalaciones
+Button_7DB33382_7065_343F_41B1_0B0F019C1828.label = Kitchen Lounge
+Button_062AF830_1140_E215_418D_D2FC11B12C47_mobile.label = LOREM IPSUM
+Button_7DB35382_7065_343F_41C5_CF0EAF3E4CFF.pressedLabel = Location
+Button_7DB35382_7065_343F_41C5_CF0EAF3E4CFF_mobile.pressedLabel = Location
+Button_7DB35382_7065_343F_41C5_CF0EAF3E4CFF_mobile.label = Location
+Button_7DB33382_7065_343F_41B1_0B0F019C1828_mobile.label = Panorama List
+Button_7DBC8382_7065_343F_4183_17B44518DB40_mobile.label = Photoalbum
+Button_7DB31382_7065_343F_41D6_641BBE1B2562.label = Suites
+Button_7DB31382_7065_343F_41D6_641BBE1B2562_mobile.label = Tour Information
+Button_7DBC8382_7065_343F_4183_17B44518DB40.label = Ubicación
+Button_5EF91F74_469F_FE4D_41AF_934D2DCCBEDB.label = lorem ipsum
+
+### Etiqueta
+Label_22BB32F4_3075_D173_4191_C8B45B85DEB8_mobile.text = DOLOR SIT AMET, CONSECTETUR
+Label_22BB22F4_3075_D173_41BB_3ACDC6CCCC83_mobile.text = LOREM IPSUM
+
+### Imágen
+Image_062A182F_1140_E20B_41B0_9CB8FFD6AA5A_mobile.url = skin/Image_062A182F_1140_E20B_41B0_9CB8FFD6AA5A_mobile_es.jpg
+Image_0661BA3F_10DB_C9BF_4166_022B870BB6A2.url = skin/Image_0661BA3F_10DB_C9BF_4166_022B870BB6A2_es.png
+Image_06C5BBA5_1140_A63F_41A7_E6D01D4CC397_mobile.url = skin/Image_06C5BBA5_1140_A63F_41A7_E6D01D4CC397_mobile_es.jpg
+Image_0B48D65D_11C0_6E0F_41A2_4D6F373BABA0_mobile.url = skin/Image_0B48D65D_11C0_6E0F_41A2_4D6F373BABA0_mobile_es.jpg
+Image_7DB3C373_7065_34DE_41BA_CF5206137DED.url = skin/Image_7DB3C373_7065_34DE_41BA_CF5206137DED_es.png
+Image_7DB3C373_7065_34DE_41BA_CF5206137DED_mobile.url = skin/Image_7DB3C373_7065_34DE_41BA_CF5206137DED_mobile_es.jpg
+
+### Texto Multilínea
+HTMLText_1F95DE40_022E_7BF1_4170_16BB769D1510.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:4.3699999999999966vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.37vmin;">Mauris aliquet neque quis libero consequat vestibulum. Donec lacinia consequat dolor viverra sagittis. Praesent consequat porttitor risus, eu condimentum nunc. Proin et velit ac sapien luctus efficitur egestas ac augue. Nunc dictum, augue eget eleifend interdum, quam libero imperdiet lectus, vel scelerisque turpis lectus vel ligula. Duis a porta sem. Maecenas sollicitudin nunc id risus fringilla, a pharetra orci iaculis. Aliquam turpis ligula, tincidunt sit amet consequat ac, imperdiet non dolor.</SPAN></SPAN></DIV></div>
+HTMLText_062AD830_1140_E215_41B0_321699661E7F_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:10.269999999999998vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:10.27vmin;font-family:'Oswald';"><B><I>LOREM IPSUM</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:10.269999999999998vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:10.27vmin;font-family:'Oswald';"><B><I>DOLOR SIT AME</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:6.229999999999996vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:6.23vmin;font-family:'Oswald';"><B>CONSECTETUR ADIPISCING ELIT. MORBI BIBENDUM PHARETRA LOREM, ACCUMSAN SAN NULLA.</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.61vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.87vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:3.61vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.61vmin;">Mauris aliquet neque quis libero consequat vestibulum. Donec lacinia consequat dolor viverra sagittis. Praesent consequat porttitor risus, eu condimentum nunc. Proin et velit ac sapien luctus efficitur egestas ac augue. Nunc dictum, augue eget eleifend interdum, quam libero imperdiet lectus, vel scelerisque turpis lectus vel ligula. Duis a porta sem. Maecenas sollicitudin nunc id risus fringilla, a pharetra orci iaculis. Aliquam turpis ligula, tincidunt sit amet consequat ac, imperdiet non dolor.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.61vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.87vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:3.61vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.61vmin;">Integer gravida dui quis euismod placerat. Maecenas quis accumsan ipsum. Aliquam gravida velit at dolor mollis, quis luctus mauris vulputate. Proin condimentum id nunc sed sollicitudin.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.61vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.87vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:6.229999999999996vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:6.23vmin;font-family:'Oswald';"><B><I>DONEC FEUGIAT:</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.3699999999999966vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.37vmin;"> </SPAN><SPAN STYLE="font-size:3.61vmin;">• Nisl nec mi sollicitudin facilisis </SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.61vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.61vmin;"> • Nam sed faucibus est.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.61vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.61vmin;"> • Ut eget lorem sed leo.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.61vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.61vmin;"> • Sollicitudin tempor sit amet non urna. </SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.61vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.61vmin;"> • Aliquam feugiat mauris sit amet.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.61vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.87vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:6.229999999999996vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:6.23vmin;font-family:'Oswald';"><B><I>LOREM IPSUM:</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:6.229999999999996vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:6.23vmin;font-family:'Oswald';"><B>$150,000</B></SPAN></SPAN></DIV></div>
+HTMLText_0B4B0DC1_11C0_6277_41A4_201A5BB3F7AE_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:9.949999999999992vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:9.95vmin;font-family:'Oswald';"><B><I>JOHN DOE</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.569999999999998vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:5.57vmin;font-family:'Oswald';"><I>Licensed Real Estate Salesperson</I></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:4.15vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.09vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:4.149999999999998vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#999999;font-size:4.15vmin;font-family:'Oswald';"><I>Tlf.: +11 111 111 111</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.149999999999998vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#999999;font-size:4.15vmin;font-family:'Oswald';"><I>jhondoe@realestate.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.149999999999998vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#999999;font-size:4.15vmin;font-family:'Oswald';"><I>www.loremipsum.com</I></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.09vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.09vmin;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:1.09vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.09vmin;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+HTMLText_5F48F5CA_427B_58C1_41C0_08EE57BBEE23.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:4.320203303684879vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ff0000;font-size:4.32vh;font-family:'Antonio';"><B>IBIS PUERTO MONTT</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.65vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:0.65vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.6518424396442184vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.65vh;font-family:'Microsoft JhengHei UI';">Llega, deja tus cosas y sal a recorrer. Estamos en Av. Diego Portales 1001, cerca del terminal de buses y de centros comerciales, ideal para viajes de turismo o de trabajo.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.65vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:0.65vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.6518424396442184vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.65vh;font-family:'Microsoft JhengHei UI';">Nuestras habitaciones cuentan con baño privado, TV, escritorio y Wi-Fi gratis. Recórrelas en 360° y conoce tu espacio antes de reservar.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.96vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:0.65vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.778907242693774vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ff0000;font-size:1.78vh;font-family:'Oswald';"><B><I>→ SERVICIOS DEL HOTEL:</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.778907242693774vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.78vh;font-family:'Microsoft Sans Serif';">• Recepción y bar abiertos las 24 horas</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.778907242693774vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.78vh;font-family:'Microsoft Sans Serif';">• Desayuno buffet</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.778907242693774vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.78vh;font-family:'Microsoft Sans Serif';">• Restaurante Ibis Kitchen</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.778907242693774vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.78vh;font-family:'Microsoft Sans Serif';">• Wi-Fi gratis en todo el hotel</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.778907242693774vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.78vh;font-family:'Microsoft Sans Serif';">• Check-in 15:00 / Check-out 12:00</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.96vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:0.65vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.778907242693774vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ff0000;font-size:1.78vh;font-family:'Oswald';"><B><I>→ TARIFA DESDE:</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.778907242693774vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.78vh;font-family:'Microsoft Sans Serif';">Precio público desde 60,48 € con Impuestos y tasas incluidos</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.7vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:3.0495552731893265vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ff0000;font-size:3.05vh;font-family:'Antonio';"><B>CONTACTO:</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.74vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.74vh;font-family:'Open Sans Semibold';">Telefono.:</SPAN><SPAN STYLE="color:#999999;font-size:1.74vh;font-family:'Open Sans Semibold';"> +56 65 222 7400</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.74vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.74vh;font-family:'Open Sans Semibold';">Dirección: </SPAN><SPAN STYLE="color:#999999;font-size:1.74vh;font-family:'Open Sans Semibold';">Avenida Diego Portales 1001, Puerto Montt</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.74vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+HTMLText_5EF90F74_469F_FE4D_4198_57985B754C9A.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:8.48vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:8.48vh;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:6.960000000000001vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:6.96vh;font-family:'Bebas Neue Bold';">ubicación</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:2.07vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:2.4142312579415504vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ff0000;font-size:2.41vh;font-family:'Bebas Neue Bold';">Avenida Diego Portales 1001, Puerto Montt</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:2.4142312579415504vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ff0000;font-size:2.41vh;font-family:'Bebas Neue Bold';">5480000 PUERTO MONTT</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:5.54vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.2vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.74vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.74vh;">En pleno centro de Puerto Montt, sobre Av. Diego Portales 1001, ibis te conecta con lo mejor de la ciudad. Cerca del terminal de buses, centros comerciales y la costanera, y con fácil acceso al aeropuerto El Tepual, es el punto de partida ideal para viajes de negocios o para descubrir el sur de Chile.</SPAN></SPAN></DIV></div>
+HTMLText_55B5F3C2_4289_3A01_41C4_7E923F70E166.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:21px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:21px;"><B>LYDIERNA</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:15px;font-family:'Liberation Sans';"><I>Tour Inmersivos 360°</I></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:12px;">Contactano</SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:12px;">WWW.LYDIERNA.COM</SPAN></SPAN></DIV></div>
+HTMLText_7DB2E382_7065_343F_41C2_951F708170F1_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:10.5px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:10.5px;font-family:'Oswald Regular';"><I>www.loremipsum.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:10.5px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:10.5px;font-family:'Oswald Regular';"><I>info@loremipsum.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:10.5px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:10.5px;font-family:'Oswald Regular';"><I>Tlf.: +11 111 111 111</I></SPAN></SPAN></DIV></div>
+
+## Tour
+
+### Descripción
+tour.description = Recorrido Virtual 360° by Lydierna
+
+### Título
+tour.name = Ibis Hotel Puerto Montt
+
+## Ventana
+
+### Cuerpo
+htmlText_3D6AC3EB_1403_B399_41B0_F90B3C14E290.html = <div style="text-align:left; color:#000; "><p STYLE="margin:0; line-height:16px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+
+### Título
+window_10BFBC4F_093C_043D_419C_1CE11BE520B2.title = Dinámico y económico hotel abierto a todos
